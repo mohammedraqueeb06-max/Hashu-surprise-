@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hashu, 22,222 hours of us 💞</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b0a20;--bg2:#4a1240;--rose:#ff5c8a;--blush:#ffd9e3;--gold:#f6c978;--ink:#fff4f7;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{height:100%;display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,var(--bg2),var(--bg) 70%);color:var(--ink);font:500 clamp(19px,4.8vw,25px)/1.6 "Cormorant Garamond",Georgia,serif}
+#pg{height:3px;background:linear-gradient(90deg,var(--rose),var(--gold));width:0;transition:width .5s}
+#m{position:relative;flex:1;overflow:hidden}
+.sl{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 26px 90px;gap:14px;overflow-y:auto}
+.sl.on{display:flex;animation:in .8s ease}
+@keyframes in{from{opacity:0;transform:scale(.96)}}
+.e{font-size:clamp(46px,13vw,68px);line-height:1;filter:drop-shadow(0 0 18px rgba(255,92,138,.6));animation:b 2.4s ease-in-out infinite}
+@keyframes b{50%{transform:scale(1.12)}}
+h1,h2{font:400 clamp(38px,11vw,64px)/1.15 "Great Vibes",cursive;color:var(--blush);text-shadow:0 0 24px rgba(255,92,138,.55)}
+h1{font-size:clamp(44px,13vw,76px)}
+p{max-width:min(100%,24em);color:var(--ink)}
+.s{font-style:italic;color:var(--gold);max-width:min(100%,24em)}
+.big{font:400 clamp(70px,24vw,130px)/1 "Great Vibes",cursive;color:var(--rose);text-shadow:0 0 40px rgba(255,92,138,.8)}
+.n{font:700 clamp(40px,13vw,72px)/1 "Cormorant Garamond",Georgia,serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.l{list-style:none;padding:0;display:grid;gap:10px}
+.l li{padding:10px 18px;border:1px solid rgba(255,217,227,.35);border-radius:999px;background:rgba(255,92,138,.12)}
+.q{font-style:italic;color:var(--blush)}
+button{font:inherit;color:var(--ink);cursor:pointer}
+#go{padding:12px 26px;border:0;border-radius:999px;background:linear-gradient(135deg,var(--rose),#ff8fa8);font-weight:700;box-shadow:0 8px 28px rgba(255,92,138,.5)}
+#nav{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;align-items:center;gap:18px}
+#nav button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,217,227,.4);background:rgba(255,255,255,.08);font-size:24px}
+#nav span{min-width:64px;text-align:center;color:var(--gold)}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.h{position:fixed;bottom:-40px;pointer-events:none;animation:up linear forwards;z-index:5}
+@keyframes up{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.sl.on,.e{animation:none}.h{display:none}}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+<main id="m"></main>
+<script>
+var S=[
+{e:"❤️",t:"Happy 22,222 Hours, Hashu",h:1,p:"Every single one of them was more beautiful because of you.",s:"Tap, swipe or press the arrows to begin our story ✨"},
+{e:"⏱️",x:"clock"},
+{e:"🌸",t:"Before there was an us",p:"I was in 9th class. You were in 8th. Then one day I saw you, and something in my heart quietly changed forever."},
+{e:"😍",t:"I fell, madly",p:"I didn’t plan it, and I didn’t know how to stop it. Every day I fell a little more in love with you, Hashu."},
+{e:"🤐",t:"The scariest thing I ever felt",p:"By 11th class I knew for sure. I wanted to tell you so badly, but my heart beat louder than my words. I was too afraid to say it to your face."},
+{e:"💌",t:"So I wrote you a letter",p:"Shaking hands and a thousand thoughts. I gave the letter to your cousin brother, and he carried my whole heart to you."},
+{e:"⏳",t:"And then, I waited",p:"You didn’t reply right away. You took your time, and I waited with a nervous smile and a hopeful heart. Every day felt like a year."},
+{e:"🌙",t:"16 May 2024, night",p:"We talked on a call, and then you said softly, “Tomorrow I will tell you something.” My heart did not sleep that night."},
+{e:"🤔",t:"The longest night",p:"What would it be? A yes? A no? I imagined every ending until the morning finally came."},
+{e:"☀️",t:"17 May 2024, morning",p:"You called, and we talked like any normal day. You hid your secret so well. I was dying inside and smiling outside."},
+{e:"✨",t:"11:45 am",big:1,p:"And then it happened, the most wonderful moment of my life. You accepted my proposal, and from that second my world became yours.",s:"17 May 2024, where forever began 💞"},
+{e:"🤝",t:"You held me up",p:"When I got fewer marks in 11th, you never judged me. You believed in me, you motivated me, and you stood by me in my worst days. You are not just my love, you are my strength."},
+{e:"📱",t:"Chats, calls and video calls",p:"So many messages. So many late-night calls. So many video calls and so many meetings. Every one of them is precious, and I keep them all safe in my heart."},
+{e:"🌦️",t:"We fought, and we loved",p:"We argued, we got angry, we understood each other. But in the end we always forgave each other and loved each other even more. That is what makes us real."},
+{e:"🚉",t:"Hostel and home, so far apart",p:"Now I’m in hostel and you’re far away at home. We can’t meet, but our love never decreased, not even a little. It grows with every video call."},
+{e:"🔢",t:"22,222 hours is…",l:["925 days and 22 hours of choosing you","1,333,320 minutes of us","79,999,200 seconds of my heart beating for you"]},
+{e:"💖",t:"Hashu, my forever",fin:1}
+];
+var m=document.getElementById("m"),pg=document.getElementById("pg"),i=0,T=new Date("2024-05-17T11:45:00+05:30").getTime();
+function B(s,k){var h="";
+if(s.x){h='<div class="e">'+s.e+'</div><h2>Our time, ticking live</h2><div class="n" id="H">0</div><p>hours together</p><p id="D" class="s"></p><p>since 17 May 2024, 11:45 am, the minute you said yes. And we’re still counting.</p>';return h}
+h='<div class="e">'+s.e+'</div><'+(s.h?"h1":"h2")+(s.big?' class="big"':"")+'>'+s.t+'</'+(s.h?"h1":"h2")+'>';
+if(s.p)h+="<p>"+s.p+"</p>";
+if(s.l)h+='<ul class="l">'+s.l.map(function(a){return"<li>"+a+"</li>"}).join("")+"</ul>";
+if(s.fin)h+='<p class="q">If love were measured in hours, I would still lose count of you.</p><p>22,222 hours ago I only had a hope. Today I have you, and that is my greatest blessing.</p><p>Distance can keep our hands apart, but never our hearts.</p><p>Here’s to every hour that’s coming, until time forgets how to count.</p><p class="q">I love you, Hashu. Today, tomorrow, always.</p><p class="s">Yours forever 💞</p><button id="go">Press if you love me too 💘</button><p id="r" class="s"></p>';
+if(s.s)h+='<p class="s">'+s.s+"</p>";return h}
+S.forEach(function(s){var d=document.createElement("section");d.className="sl";d.innerHTML=B(s);m.appendChild(d)});
+var nav=document.createElement("div");nav.id="nav";nav.innerHTML='<button id="pv" aria-label="Previous page">‹</button><span id="c"></span><button id="nx" aria-label="Next page">›</button>';m.appendChild(nav);
+var sl=m.querySelectorAll(".sl");
+function show(n){i=Math.max(0,Math.min(S.length-1,n));sl.forEach(function(e,k){e.classList.toggle("on",k===i)});sl[i].scrollTop=0;document.getElementById("c").textContent=(i+1)+" / "+S.length;pg.style.width=((i+1)/S.length*100)+"%"}
+function heart(x,y,sz,du){var e=document.createElement("span");e.className="h";e.textContent=["❤️","💖","💗","💞","💕"][Math.floor(Math.random()*5)];e.style.left=x+"px";e.style.fontSize=sz+"px";e.style.animationDuration=du+"s";if(y!=null)e.style.bottom=y+"px";document.body.appendChild(e);setTimeout(function(){e.remove()},du*1000)}
+function tick(){var d=Date.now()-T,H=document.getElementById("H");if(!H)return;var s=Math.floor(d/1e3);H.textContent=Math.floor(s/3600).toLocaleString("en-US");document.getElementById("D").textContent=Math.floor(s/86400)+" days, "+Math.floor(s%86400/3600)+" hours, "+Math.floor(s%3600/60)+" min, "+(s%60)+" sec"}
+document.getElementById("nx").onclick=function(){show(i+1)};
+document.getElementById("pv").onclick=function(){show(i-1)};
+document.addEventListener("keydown",function(e){if(e.key==="ArrowRight")show(i+1);if(e.key==="ArrowLeft")show(i-1)});
+var sx=0;m.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});
+m.addEventListener("touchend",function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(i+(d<0?1:-1))});
+m.addEventListener("click",function(e){if(e.target.closest("button"))return;show(i+(e.clientX<innerWidth*.35?-1:1))});
+var g=document.getElementById("go");g.onclick=function(){document.getElementById("r").textContent="I knew it. I love you more, Hashu 🥰";for(var k=0;k<40;k++)heart(Math.random()*innerWidth,null,20+Math.random()*30,3+Math.random()*3)};
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(function(){heart(Math.random()*innerWidth,null,14+Math.random()*22,6+Math.random()*5)},650);
+setInterval(tick,1000);tick();show(0);
+</script>
+</body>
+</html>
